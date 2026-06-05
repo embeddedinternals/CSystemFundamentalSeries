@@ -1,0 +1,75 @@
+C System Foundations Series
+===============================
+
+Building a Systems Engineer's Mental Model of C from Binary to Machine Reality
+
+The C System Foundations Series is designed to help developers understand C beyond syntax by connecting every concept to hardware, memory, compilers, operating systems, and machine execution.
+Instead of learning C as a programming language, this series teaches C as the language that powers operating systems, embedded systems, kernels, drivers, compilers, and performance-critical software.
+
+Series Goal 
+=============
+Binary
+   ↓
+Data Representation
+   ↓
+Types & Memory
+   ↓
+Operators & Evaluation
+   ↓
+Compiler Assumptions
+   ↓
+Undefined Behavior
+   ↓
+Machine Reality
+
+Episode Roadmap
+=================
+
+(Binary → Types → Operators → Evaluation → UB → Machine Reality ⭐)
+EP01 — Why C Still Rules Systems Programming (Hardware → OS → Compiler → Performance)
+EP02 — Binary, Hex & Computer Numbers (Bit → Byte → Binary → Hex → Representation)
+EP03 — Variables, Types & Memory Reality (Type → Size → Storage → Representation)
+EP04 — Integer Overflow, Promotions & Conversion (Signed → Unsigned → Overflow → Promotion)
+EP05 — Arithmetic Operators Through CPU Thinking (+ → - → * → / → % → ++ → --)
+EP06 — Comparison, Logical & Conditional Operators (== → != → < → > → && → || → ?:)
+EP07 — Bitwise Operators Deep Dive (& → | → ^ → ~ → << → >> → Bit Masks)
+EP08 — sizeof, Casts & Type System (sizeof → Cast → Conversion → Type Safety)
+EP09 — Expressions, Precedence, UB & Compiler Assumptions (Evaluation Order → Sequence Points → UB)
+EP10 — Floating Point, Endianness & C Abstract Machine (IEEE754 → Byte Order → Compiler Reality)
+
+
+Community & Resources
+===========================
+
+Telegram: https://t.me/EmbeddedInternalsbyJyotiSingh
+GitHub: https://github.com/embeddedinternals
+Website: https://embeddedinternals.com
+Contact: [embeddedinternals.js@gmail.com](mailto:embeddedinternals.js@gmail.com)
+
+Channel (Embedded Internals | Jyoti Singh)
+===============================================
+
+https://www.youtube.com/@embeddedinternals
+
+Helping developers think like Systems Engineers.
+Topics include:
+----------------
+* C Programming
+* Linux Internals
+* Operating Systems
+* Memory Management
+* Embedded Systems
+* Compilers
+* Concurrency
+* Debugging
+* System Design
+* Performance Engineering
+
+C System Foundations Series:
+================================
+Playlist: https://www.youtube.com/playlist?list=PLd-Mqqd-1qDIzZqjOAyT4o00SWAmeRl52
+
+Execution Awareness Series 
+============================
+Playlist: https://www.youtube.com/playlist?list=PLd-Mqqd-1qDJU5RZNkDyLN5pp4B_hXSzL
+
